@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Nexora Digital — solusi digital modern untuk kebutuhan bisnis Anda.">
+<title>Nexora Digital</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c2e;--panel2:#17253b;--text:#edf3ff;--muted:#9eacc3;--blue:#568cff;--cyan:#55d6d0;--line:rgba(255,255,255,.09)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f4f7fc;color:#172033;font:15px/1.6 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{background:var(--bg);color:var(--text);position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.08em}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,var(--blue),#795cf5);display:grid;place-items:center;color:white;font-size:20px}
+.links{display:flex;align-items:center;gap:30px;color:#c2cde0;font-size:14px}.links a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 18px;border-radius:10px;background:var(--blue);color:white;font-weight:700;border:0;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.ghost{background:rgba(255,255,255,.08);border:1px solid var(--line)}
+.menu{display:none;background:none;border:0;color:white;font-size:25px;cursor:pointer}
+.hero{background:radial-gradient(ellipse at 80% 20%,#243d70 0,transparent 38%),linear-gradient(120deg,#0b1220,#101d33 65%,#132746);color:white;padding:86px 0 78px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:55px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:#b9d0ff;background:rgba(86,140,255,.13);border:1px solid rgba(86,140,255,.25);padding:7px 12px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:.1em}
+.dot{width:7px;height:7px;border-radius:50%;background:var(--cyan);box-shadow:0 0 12px var(--cyan)}
+h1{font-size:clamp(40px,5.5vw,64px);line-height:1.08;letter-spacing:-.045em;margin:22px 0 18px}.gradient{background:linear-gradient(90deg,#7eafff,#67e0d7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#b4c1d6;max-width:540px;font-size:17px;margin:0 0 28px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.visual{min-height:340px;position:relative;display:grid;place-items:center}
+.orbit{width:290px;height:290px;border:1px solid rgba(151,185,255,.25);border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 80px rgba(70,122,255,.12)}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(151,185,255,.18);border-radius:50%;inset:28px}.orbit:after{inset:58px}
+.core{width:125px;height:125px;border-radius:35px;background:linear-gradient(145deg,#669cff,#725cf0);display:grid;place-items:center;font-size:48px;box-shadow:0 22px 70px rgba(76,120,255,.4);z-index:1}
+.float{position:absolute;background:#172943;border:1px solid rgba(255,255,255,.12);border-radius:13px;padding:12px 15px;color:#dce8ff;box-shadow:0 15px 40px #050b1680;font-size:12px}.float strong{display:block;font-size:17px;color:white}.f1{top:22px;right:0}.f2{bottom:28px;left:0}
+section{padding:76px 0}.section-head{text-align:center;max-width:620px;margin:0 auto 38px}.kicker{color:#4d7fe0;text-transform:uppercase;font-size:11px;font-weight:800;letter-spacing:.16em}.section-head h2{font-size:34px;letter-spacing:-.03em;margin:8px 0}.section-head p{color:#718097;margin:0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:-1px}.stat{background:white;padding:25px;border:1px solid #e8edf5;border-radius:16px;text-align:center;box-shadow:0 8px 25px #1c31500a}.stat strong{display:block;font-size:30px;color:#1e3152}.stat span{color:#8491a5;font-size:13px}
+.services{background:#fff}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{padding:25px;border:1px solid #e8edf5;border-radius:16px;background:white;transition:.2s}.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px #1b345012;border-color:#d4e1f8}.ico{width:48px;height:48px;border-radius:14px;background:#edf3ff;color:#477ee8;display:grid;place-items:center;font-size:23px;margin-bottom:17px}.card h3{margin:0 0 7px;font-size:17px}.card p{color:#78869b;font-size:14px;margin:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}.about-panel{background:linear-gradient(145deg,#14233a,#203b64);color:white;border-radius:22px;padding:35px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between}.about-panel .big{font-size:58px;font-weight:850;line-height:1}.about-panel p{color:#b7c8e2;max-width:330px}.about-copy h2{font-size:34px;line-height:1.2;margin:10px 0}.about-copy p{color:#77859a}
+.contact{background:#101b2d;color:white}.contact-inner{display:flex;justify-content:space-between;align-items:center;gap:30px}.contact h2{font-size:32px;margin:5px 0}.contact p{color:#aab8ce;margin:0}
+footer{background:#0b1220;color:#8d9bb1;padding:24px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+.toast{position:fixed;bottom:22px;right:22px;background:#14233a;color:white;padding:13px 17px;border-radius:12px;box-shadow:0 10px 35px #0003;opacity:0;transform:translateY(12px);transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translateY(0)}
+@media(max-width:760px){.links{display:none;position:absolute;top:76px;left:0;right:0;background:#101b2d;padding:20px;flex-direction:column;align-items:flex-start;gap:18px}.links.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero{padding:65px 0 55px}.hero-grid,.about-grid{grid-template-columns:1fr;gap:25px}.visual{min-height:290px}.orbit{width:245px;height:245px}.cards{grid-template-columns:1fr 1fr}.stats{gap:9px}.stat{padding:18px 8px}.stat strong{font-size:24px}.contact-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:480px){.wrap{width:min(100% - 30px,1120px)}.cards{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.stat{display:flex;align-items:center;justify-content:space-between;text-align:left}.section-head h2,.about-copy h2{font-size:29px}.float{padding:9px 11px}.f1{right:-3px}.f2{left:-3px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><nav>
+    <a class="brand" href="#home"><span class="logo">N</span><span>NEXORA <span style="color:#80aaff">DIGITAL</span></span></a>
+    <div class="links" id="navLinks"><a href="#home">Beranda</a><a href="#services">Layanan</a><a href="#about">Tentang Kami</a><a href="#contact">Kontak</a></div>
+    <a class="btn nav-cta" href="#contact">Hubungi Kami</a>
+    <button class="menu" id="menuBtn" aria-label="Buka menu">☰</button>
+  </nav></div>
+</header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+  <div><span class="eyebrow"><span class="dot"></span> DIGITAL PLATFORM</span>
+    <h1>Ide Hebat,<br><span class="gradient">Solusi Digital.</span></h1>
+    <p>Kami membantu menghadirkan pengalaman digital yang modern, praktis, dan dirancang untuk mendukung perkembangan bisnis Anda.</p>
+    <div class="actions"><a class="btn" href="#services">Jelajahi Layanan ↗</a><a class="btn ghost" href="#about">Pelajari Kami</a></div>
+  </div>
+  <div class="visual" aria-label="Ilustrasi teknologi digital"><div class="orbit"><div class="core">✦</div></div><div class="float f1">Layanan Digital<strong>Terintegrasi</strong></div><div class="float f2">Pengalaman<strong>Lebih Praktis</strong></div></div>
+</div></section>
+<section style="padding:30px 0 70px"><div class="wrap stats">
+  <div class="stat"><strong>12.5K+</strong><span>Pengguna Terjangkau</span></div><div class="stat"><strong>24/7</strong><span>Dukungan Informasi</span></div><div class="stat"><strong>99.9%</strong><span>Komitmen Layanan</span></div>
+</div></section>
+<section class="services" id="services"><div class="wrap">
+  <div class="section-head"><span class="kicker">Apa yang kami tawarkan</span><h2>Layanan Kami</h2><p>Solusi yang fleksibel untuk membantu kebutuhan digital Anda.</p></div>
+  <div class="cards">
+    <article class="card"><div class="ico">⌘</div><h3>Web Development</h3><p>Pembuatan website modern, responsif, dan mudah digunakan di berbagai perangkat.</p></article>
+    <article class="card"><div class="ico">☏</div><h3>Customer Support</h3><p>Pengalaman layanan pelanggan yang informatif, ramah, dan terstruktur.</p></article>
+    <article class="card"><div class="ico">▤</div><h3>Data Management</h3><p>Pengelolaan informasi agar lebih rapi, mudah dipantau, dan efisien.</p></article>
+    <article class="card"><div class="ico">◇</div><h3>Digital Consulting</h3><p>Pendampingan untuk menentukan langkah digital yang sesuai kebutuhan.</p></article>
+    <article class="card"><div class="ico">⬡</div><h3>System Integration</h3><p>Menghubungkan alur kerja dan layanan agar bekerja lebih selaras.</p></article>
+    <article class="card"><div class="ico">✓</div><h3>Security Awareness</h3><p>Mengutamakan praktik keamanan dan perlindungan informasi.</p></article>
+  </div>
+</div></section>
+<section id="about"><div class="wrap about-grid">
+  <div class="about-panel"><div><span class="kicker" style="color:#9fc0ff">TENTANG NEXORA</span><p>Teknologi seharusnya membuat pekerjaan terasa lebih mudah.</p></div><div class="big">Think.<br>Build.<br><span style="color:#77a8ff">Grow.</span></div></div>
+  <div class="about-copy"><span class="kicker">Kenali kami</span><h2>Membangun pengalaman digital yang lebih baik.</h2><p>Nexora Digital adalah contoh identitas brand untuk platform digital. Kami percaya tampilan yang jelas, navigasi sederhana, dan layanan yang tepat dapat menciptakan pengalaman yang lebih baik.</p><a class="btn" href="#contact">Mulai Percakapan</a></div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><span class="kicker" style="color:#8db3ff">TERHUBUNG DENGAN KAMI</span><h2>Punya ide untuk diwujudkan?</h2><p>Mari mulai percakapan dan kembangkan ide Anda.</p></div><a class="btn" href="mailto:hello@nexora.example">Email Nexora ↗</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Nexora Digital. Seluruh hak cipta dilindungi.</span><span>Website demo · Dibuat dengan HTML, CSS & JavaScript</span></div></footer>
+<div class="toast" id="toast">Terima kasih telah mengunjungi Nexora Digital.</div>
+<script>
+const menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+menuBtn.addEventListener('click',()=>navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>navLinks.classList.remove('open')));
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const t=document.getElementById('toast');t.classList.add('show');setTimeout(()=>t.classList.remove('show'),1800)}));
+</script>
+</body>
+</html>
